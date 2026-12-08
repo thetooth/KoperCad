@@ -1,0 +1,4 @@
+KoperCAD experimental build 2026-12-08T11:13:22Z
+
+Included:
+main 9fee68ee
